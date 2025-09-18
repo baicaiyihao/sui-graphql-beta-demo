@@ -11,6 +11,7 @@ const navItems = [
   { href: '/demo/transactions', label: 'Transactions' },
   { href: '/demo/address', label: 'Address' },
   { href: '/demo/objects', label: 'Objects' },
+  { href: '/demo/defi', label: 'DeFi' }, 
   { href: '/demo/checkpoints', label: 'Checkpoints' },
   { href: '/demo/dynamic-fields', label: 'Dynamic Fields' },
 ];
